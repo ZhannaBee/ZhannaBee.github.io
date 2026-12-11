@@ -107,7 +107,8 @@
   .trust span{display:inline-flex;align-items:center;gap:7px}
   .tick{width:15px;height:15px;flex:0 0 15px;color:var(--accent)}
 
-  section{padding:76px 0}
+  section{padding:76px 0;scroll-margin-top:70px}
+  article.card, .launch, #top{scroll-margin-top:86px}
   section.soft{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   h2{font-size:clamp(25px,3.2vw,34px);line-height:1.18;letter-spacing:-.022em;margin:0 0 12px;font-weight:730}
   .sub{color:var(--muted);margin:0;max-width:66ch}
@@ -177,6 +178,11 @@
   .foot-col h5{margin:0 0 10px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#7d87a8;font-weight:700}
   .foot-col ul{list-style:none;margin:0;padding:0}
   .foot-col li{margin:7px 0}
+  .listed{margin-top:40px;padding-top:28px;border-top:1px solid #1b2340}
+  .listed h5{margin:0 0 12px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#7d87a8;font-weight:700}
+  .listed .badges{margin-top:0}
+  .listed img{display:block;height:44px;width:auto}
+  .listed-links{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 0;padding:0;font-size:13.6px}
   .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
   .badge{
     display:inline-flex;align-items:center;gap:9px;
@@ -340,7 +346,7 @@
   <section class="soft" id="principles">
     <div class="wrap">
       <h2>How we build</h2>
-      <p class="sub">The same five rules for every product. They are the reason the extensions ask for so little and cost so little to run.</p>
+      <p class="sub">The same six rules for every product. They are the reason the extensions ask for so little and cost so little to run.</p>
       <div class="grid-2">
         <div class="principle">
           <h4>Local-first by design</h4>
@@ -400,6 +406,16 @@
     </div>
 
     <!-- DIRECTORY_BADGES -->
+    <div class="listed" id="listed-on">
+      <h5>Listed on</h5>
+      <div class="badges">
+        <a href="https://extensionfinder.io/extension/chattable-ai-chat-to-excel-markdown-exporter" target="_blank" rel="noopener"><img src="https://extensionfinder.io/badge/listed.svg" alt="ChatTable — AI Chat to Excel &amp; Markdown Exporter on ExtensionFinder" width="200" height="44" loading="lazy"></a>
+      </div>
+      <ul class="listed-links">
+        <li><a href="https://extensionfinder.io/extension/chattable-ai-chat-to-excel-markdown-exporter">ChatTable — AI Chat to Excel &amp; Markdown Exporter on ExtensionFinder</a></li>
+        <li><a href="https://extensionfinder.io/extension/promptkit-p-prompt-vault-variables-for-chatgpt-claude-gemini">PromptKit — /p Prompt Vault &amp; Variables for ChatGPT, Claude &amp; Gemini on ExtensionFinder</a></li>
+      </ul>
+    </div>
 
     <div class="foot-bottom">
       <span>© 2026 CleanParse Lab. Made by an independent developer.</span>
